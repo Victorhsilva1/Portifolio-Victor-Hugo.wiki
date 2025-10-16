@@ -19,7 +19,11 @@ Este portfólio tem como objetivo apresentar minhas habilidades, formação e ex
 
 **Linguagens & Frameworks:** JavaScript, Node.js, Java (Spring), Python, HTML5, CSS3, Bootstrap,
 Tailwind
+---
 **Banco de Dados:** MySQL, PostgreSQL
+---
 **Ferramentas:** Git/GitHub, Figma, Power BI, Postman, Packet Tracer
+---
 **Outros:** Zabbix, Documentação técnica, IoT, API Rest, UI/UX
+---
 **Boas Práticas:** Clean Code, SOLID
